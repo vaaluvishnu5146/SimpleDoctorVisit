@@ -1,0 +1,82 @@
+[
+  {
+    "username": "john_doe",
+    "email": "john.doe@example.com",
+    "phone": "1234567890",
+    "dob": "1990-01-01",
+    "password": "securePassword123",
+    "role": "admin"
+  },
+  {
+    "username": "jane_smith",
+    "email": "jane.smith@example.com",
+    "phone": "9876543210",
+    "dob": "1985-05-15",
+    "password": "securePassword456",
+    "role": "doctor"
+  },
+  {
+    "username": "mike_brown",
+    "email": "mike.brown@example.com",
+    "phone": "4567891230",
+    "dob": "1995-03-10",
+    "password": "securePassword789",
+    "role": "receptionist"
+  },
+  {
+    "username": "susan_white",
+    "email": "susan.white@example.com",
+    "phone": "7891234560",
+    "dob": "2000-07-20",
+    "password": "securePassword321",
+    "role": "patient"
+  },
+  {
+    "username": "david_green",
+    "email": "david.green@example.com",
+    "phone": "3216549870",
+    "dob": "1980-11-25",
+    "password": "securePassword654",
+    "role": "manager"
+  },
+  {
+    "username": "emma_jones",
+    "email": "emma.jones@example.com",
+    "phone": "1112223334",
+    "dob": "1992-04-12",
+    "password": "securePassword111",
+    "role": "patient"
+  },
+  {
+    "username": "liam_wilson",
+    "email": "liam.wilson@example.com",
+    "phone": "2223334445",
+    "dob": "1988-09-23",
+    "password": "securePassword222",
+    "role": "patient"
+  },
+  {
+    "username": "olivia_brown",
+    "email": "olivia.brown@example.com",
+    "phone": "3334445556",
+    "dob": "1996-01-30",
+    "password": "securePassword333",
+    "role": "patient"
+  },
+  {
+    "username": "noah_davis",
+    "email": "noah.davis@example.com",
+    "phone": "4445556667",
+    "dob": "1993-07-18",
+    "password": "securePassword444",
+    "role": "patient"
+  },
+  {
+    "username": "ava_martin",
+    "email": "ava.martin@example.com",
+    "phone": "5556667778",
+    "dob": "1999-11-05",
+    "password": "securePassword555",
+    "role": "patient"
+  }
+]
