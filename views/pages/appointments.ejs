@@ -1,0 +1,35 @@
+<html>
+  <head>
+    <%- include('../partials/head', { title }); %>
+  </head>
+  <body>
+    <%- include('../partials/header');%>
+    <div class="p-4">
+      <h1 class="mb-5">Listing all appointments</h1>
+      <table class="table">
+        <thead>
+          <tr>
+            <th scope="col">Id</th>
+            <th scope="col">Patient Name</th>
+            <th scope="col">Doctor Name</th>
+            <th scope="col">Consultation Date</th>
+            <th scope="col">Appointment Status</th>
+            <th scope="col">Creation Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% appointments.forEach(function(appointment) { %>
+          <tr>
+            <th scope="row"><%= appointment._id %></th>
+            <td><%= appointment.patientId.username %></td>
+            <td><%= appointment.doctorId %></td>
+            <td><%= appointment.appointmentDate %></td>
+            <td><%= appointment.status %></td>
+            <td><%= appointment.createdAt %></td>
+          </tr>
+          <% }); %>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>

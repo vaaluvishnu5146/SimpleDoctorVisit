@@ -18,6 +18,26 @@ exports.createAppointment = async (req, res) => {
   }
 };
 
+// Create a new appointment for web
+exports.createAppointmentForWeb = async (req, res) => {
+  try {
+    const { patientId, doctorId, appointmentDate, reason } = req.body;
+    const newAppointment = new Appointment({
+      patientId,
+      doctorId,
+      appointmentDate,
+      reason,
+    });
+    const savedAppointment = await newAppointment.save();
+    if (savedAppointment) {
+      res.redirect("/appointments");
+    }
+  } catch (error) {
+    console.error("Error creating appointment:", error);
+    res.redirect("/servererror");
+  }
+};
+
 // Get all appointments
 exports.getAllAppointments = async (req, res) => {
   try {

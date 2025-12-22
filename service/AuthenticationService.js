@@ -35,7 +35,7 @@ exports.register = async (req, res) => {
 };
 
 // User Login
-exports.login = async (req, res) => {
+exports.signin = async (req, res) => {
   try {
     const { email, password } = req.body;
 
@@ -57,5 +57,32 @@ exports.login = async (req, res) => {
     res.status(200).json({ token, user });
   } catch (error) {
     res.status(500).json({ message: "Server error", error });
+  }
+};
+
+// User Signin
+exports.login = async (req, res) => {
+  try {
+    console.log("Login request body:", req);
+    const { email, password } = req.body;
+    console.log("Email:", email, "Password:", password);
+    // Find user by email
+    const user = await User.findOne({ email });
+    if (!user) {
+      return res.render("pages/login", { error: "Invalid credentials" });
+    }
+
+    // Check password
+    const isMatch = await user.comparePassword(password);
+    if (!isMatch) {
+      return res.render("pages/login", { error: "Invalid credentials" });
+    }
+
+    // Generate token
+    const token = generateToken(user);
+    res.cookie("token", token, { httpOnly: true });
+    res.redirect("/appointments");
+  } catch (error) {
+    res.render("pages/servererror", { error: "500 Internal Server error" });
   }
 };
